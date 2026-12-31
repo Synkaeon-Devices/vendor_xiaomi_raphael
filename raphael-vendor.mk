@@ -234,7 +234,6 @@ PRODUCT_PACKAGES += \
     libdepthmapwrapper \
     camera.qcom \
     com.qti.chi.override \
-    fingerprint.goodix_fod.default \
     vendor.qti.hardware.sensorscalibrate@1.0-impl \
     vendor.xiaomi.hardware.motor@1.0-impl \
     libFaceGrade \
@@ -265,7 +264,6 @@ PRODUCT_PACKAGES += \
     libarcsoft_portrait_lighting_c \
     libarcsoft_preview_deflicker \
     libarcsoft_supernight \
-    libarm_proxy_skel \
     libc++_shared \
     libcamera_nn_stub \
     libcamera_scene \
@@ -278,8 +276,6 @@ PRODUCT_PACKAGES += \
     libcamxtintlessalgo \
     libcom.qti.chinodeutils \
     libft2vendor \
-    libgf_hal \
-    libhvx_proxy_stub \
     libmialgo_fs \
     libmialgo_rfs \
     libmialgo_sd \
